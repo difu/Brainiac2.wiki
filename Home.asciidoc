@@ -1,2 +1,4 @@
 Welcome to the Brainiac2 wiki!
 
+
+Collection of useful thinks that might help development can be found link:difu/Brainiac2/wiki/Useful-links[here].
