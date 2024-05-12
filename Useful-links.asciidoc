@@ -1,0 +1,1 @@
+- Vertex colors in custom quick3d geometry: https://stackoverflow.com/questions/75545210/qquick3dgeometry-color-not-showing-in-point
