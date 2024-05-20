@@ -1,1 +1,7 @@
 - Vertex colors in custom quick3d geometry: https://stackoverflow.com/questions/75545210/qquick3dgeometry-color-not-showing-in-point
+
+
+
+- Currently, there is an issue when creating the sphinx documentation: If there is a headerfile containing a Q_PROPERTY, breathe/sphinx crashes.
+* see https://github.com/breathe-doc/breathe/issues/574 and https://github.com/breathe-doc/breathe/blob/main/breathe/renderer/sphinxrenderer.py
+* Workaround: adding +'property': (CMacroObject, 'macro'),+  to https://github.com/breathe-doc/breathe/blob/main/breathe/renderer/sphinxrenderer.py in +cpp_classes+
